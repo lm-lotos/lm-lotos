@@ -1,16 +1,16 @@
-## Hi there 👋
+👋 Hi, I'm Larysa
 
-<!--
-**lm-lotos/lm-lotos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am studying Data Analytics and Python.
+This profile contains my learning projects, practical exercises, and ETL tasks.
 
-Here are some ideas to get you started:
+🔧 Skills
+- Python (basic)
+- Data processing
+- Git & GitHub
+- ETL basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📂 Repositories
+- python-for-data — learning repository for Python and ETL practice
+
+🎯 Goal
+To grow as a Data Analyst and work with data-driven solutions.
